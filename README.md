@@ -1,10 +1,10 @@
 
 # Hi there 👋
 
-##👤 About Me
+## 👤 About Me
 I am a Software Development student at Masinde Muliro University with a strong interest in building practical software solutions. I enjoy developing systems that solve real-world problems and continuously learning new technologies.
 
-##🌐Current Projects
+## 🌐Current Projects
 - Farm Management System
 - Budget Control System
 - Event Poster Generator (React)
