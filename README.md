@@ -1,15 +1,15 @@
 
 # Hi there 👋
 
-## About Me
+##👤 About Me
 I am a Software Development student at Masinde Muliro University with a strong interest in building practical software solutions. I enjoy developing systems that solve real-world problems and continuously learning new technologies.
 
-## Current Projects
+##🌐Current Projects
 - Farm Management System
 - Budget Control System
 - Event Poster Generator (React)
 
-## Technologies & Tools
+## 👨‍💻Technologies & Tools
 - Java
 - Kotlin
 - JavaScript
@@ -17,13 +17,13 @@ I am a Software Development student at Masinde Muliro University with a strong i
 - Git & GitHub
 - TailwindCSS
 
-## Learning
+## ⚡️Learning
 Currently exploring:
 - Cloud technologies
 - Mobile development
 - AI-powered applications
 
-## Goals
+## 🎯Goals
 To become a professional software developer by building scalable and useful systems.
 
 ## Connect With Me
