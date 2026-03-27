@@ -10,12 +10,12 @@ I am a Software Development student at Masinde Muliro University with a strong i
 - Event Poster Generator (React)
 
 ## 👨‍💻Technologies & Tools
-- Java
-- Kotlin
 - JavaScript
 - React
 - Git & GitHub
 - TailwindCSS
+- Nodejs
+- MySQL 
 
 ## ⚡️Learning
 Currently exploring:
